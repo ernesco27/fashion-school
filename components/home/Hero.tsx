@@ -47,20 +47,11 @@ const Hero = () => {
           className="w-full h-full"
         >
           {banners.map((banner, index) => (
-            <SwiperSlide
-              key={index}
-              className="relative w-full h-screen"
-              // style={{
-              //   backgroundImage: `url(${banner.imageUrl})`,
-              //   height: "100%",
-              //   backgroundSize: "cover",
-              //   backgroundPosition: "center",
-              //   backgroundColor: "black",
-              // }}
-            >
+            <SwiperSlide key={index} className="relative w-full h-screen">
               <Image
                 src={banner.imageUrl}
                 alt={banner.titleOne}
+                quality={75}
                 fill
                 priority={index === 0} // only first image loads eagerly
                 className="object-cover"

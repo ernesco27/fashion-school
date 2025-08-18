@@ -55,6 +55,7 @@ const StudentGallery = () => {
                   <Image
                     src={item.image}
                     alt={item.title}
+                    quality={75}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />

@@ -88,6 +88,7 @@ const FacultySection = () => {
                   src="/images/demo-2.jpg"
                   alt="Faculty member teaching students"
                   fill
+                  quality={75}
                   className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
