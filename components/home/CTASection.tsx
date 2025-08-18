@@ -39,8 +39,8 @@ const CTASection = () => {
             <span className="text-primary-500">Fashion Journey?</span>
           </h2>
           <p className="text-md lg:text-lg text-white/90 max-w-2xl mx-auto mb-8">
-            Join thousands of successful graduates who've launched their careers
-            with us. Your creative future starts here.
+            Join thousands of successful graduates who&apos;ve launched their
+            careers with us. Your creative future starts here.
           </p>
         </div>
 

@@ -2,9 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ExternalLink, Heart, Eye } from "lucide-react";
-// import studentRunway from "@/assets/student-runway.jpg";
-// import fashionClassroom from "@/assets/fashion-classroom.jpg";
+import { ExternalLink } from "lucide-react";
 import Image from "next/image";
 import Reveal from "../custom/Reveal";
 

@@ -1,8 +1,6 @@
 "use client";
 
 import { Card, CardContent } from "@/components/ui/card";
-import { Star, Award, Users } from "lucide-react";
-import facultyImage from "@/assets/faculty-teaching.jpg";
 import AwardCard from "../custom/AwardCard";
 import Image from "next/image";
 import Reveal from "../custom/Reveal";
@@ -97,8 +95,9 @@ const FacultySection = () => {
                 {/* Quote Overlay */}
                 <div className="absolute bottom-8 left-8 right-8 text-white">
                   <blockquote className="text-lg font-medium mb-3">
-                    "Fashion is not just about clothes—it's about expressing
-                    identity, culture, and pushing creative boundaries."
+                    &quot;Fashion is not just about clothes—it&apos;s about
+                    expressing identity, culture, and pushing creative
+                    boundaries.&quot;
                   </blockquote>
                   <cite className="text-primary-500 font-semibold">
                     — Madam, Head of Design

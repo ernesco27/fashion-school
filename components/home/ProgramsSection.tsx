@@ -1,6 +1,5 @@
 "use client";
 
-import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Palette, Shirt, Scissors, TrendingUp } from "lucide-react";
 import ProgramCard from "../custom/ProgramCard";
