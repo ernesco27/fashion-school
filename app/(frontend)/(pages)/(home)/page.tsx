@@ -9,7 +9,7 @@ import React from "react";
 const Home = () => {
   return (
     <>
-      {/* <Hero /> */}
+      <Hero />
       <ProgramsSection />
       <FacultySection />
       <StudentGallery />
