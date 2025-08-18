@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import Reveal from "../custom/Reveal";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import { Navigation, Autoplay } from "swiper/modules";
 
 // Import Swiper styles
 import "swiper/css";
@@ -14,6 +14,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 import "../../app/(frontend)/(pages)/(home)/style.css";
+import Image from "next/image";
 
 const Hero = () => {
   const banners = [
@@ -39,29 +40,32 @@ const Hero = () => {
     <section className="relative  ">
       <div className="relative lg:min-h-screen flex items-center overflow-hidden ">
         <Swiper
-          autoplay={{
-            delay: 6000,
-            disableOnInteraction: false,
-          }}
-          spaceBetween={0}
-          slidesPerView={1}
-          navigation={true}
-          loop={true}
-          modules={[Autoplay, Navigation, Pagination]}
-          className=" w-full h-full"
+          autoplay={{ delay: 6000, disableOnInteraction: false }}
+          loop
+          navigation
+          modules={[Autoplay, Navigation]}
+          className="w-full h-full"
         >
           {banners.map((banner, index) => (
             <SwiperSlide
               key={index}
-              className="w-full h-full"
-              style={{
-                backgroundImage: `url(${banner.imageUrl})`,
-                height: "100%",
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-                backgroundColor: "black",
-              }}
+              className="relative w-full h-screen"
+              // style={{
+              //   backgroundImage: `url(${banner.imageUrl})`,
+              //   height: "100%",
+              //   backgroundSize: "cover",
+              //   backgroundPosition: "center",
+              //   backgroundColor: "black",
+              // }}
             >
+              <Image
+                src={banner.imageUrl}
+                alt={banner.titleOne}
+                fill
+                priority={index === 0} // only first image loads eagerly
+                className="object-cover"
+                sizes="100vw"
+              />
               <div className="relative z-10  py-32 flex-center px-6 ">
                 <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent "></div>
                 <div className="max-w-2xl">
